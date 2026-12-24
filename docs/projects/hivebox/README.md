@@ -249,9 +249,9 @@ Roadmap Module: [Expand - Constructing a Shell](../../foundations/module-04)
     - More than 37: Too Hot
 
 ### 4.3 Containers
-
-- Create a KIND configuration to run with Ingress-Nginx.
+- Create a KIND configuration that exposes the ports needed to reach the app from outside the cluster.
 - Create Kubernetes core manifests to deploy the application.
+- Route external traffic to the app using Ingress or Gateway API (Hint: [Traefik](https://doc.traefik.io/traefik/) supports both methods).
 
 ### 4.4 Continuous Integration
 
